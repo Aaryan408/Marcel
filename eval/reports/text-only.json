@@ -1,0 +1,452 @@
+[
+ {
+  "id": "lookup-1",
+  "type": "lookup",
+  "question": "What was Alphabet's research and development expense in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc.'s research and development expense was $39,500 million in 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 15765,
+  "tokens": 5994,
+  "calls": 4,
+  "wall_s": 22.6
+ },
+ {
+  "id": "lookup-2",
+  "type": "lookup",
+  "question": "What were Apple's total assets at the end of fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.'s total assets at the end of fiscal 2022 were $352,755 million."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 6515,
+  "tokens": 10826,
+  "calls": 3,
+  "wall_s": 13.4
+ },
+ {
+  "id": "lookup-3",
+  "type": "lookup",
+  "question": "What was Microsoft's operating income in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation's operating income in fiscal 2022 was $83,383 million."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 3062,
+  "tokens": 10659,
+  "calls": 3,
+  "wall_s": 9.5
+ },
+ {
+  "id": "lookup-4",
+  "type": "lookup",
+  "question": "What were Google Cloud revenues in 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 26,280 or 26.3 billion"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 2609,
+  "tokens": 4084,
+  "calls": 2,
+  "wall_s": 7.2
+ },
+ {
+  "id": "lookup-5",
+  "type": "lookup",
+  "question": "What were Apple's net sales in Greater China in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple's net sales in Greater China in 2022 were $74,200 million."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 47157,
+  "tokens": 5010,
+  "calls": 4,
+  "wall_s": 50.0
+ },
+ {
+  "id": "lookup-6",
+  "type": "lookup",
+  "question": "What was Microsoft's diluted earnings per share in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft's diluted earnings per share in fiscal 2022 was $9.65."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 44625,
+  "tokens": 7884,
+  "calls": 4,
+  "wall_s": 46.9
+ },
+ {
+  "id": "calc-1",
+  "type": "calculation",
+  "question": "By what percentage did Microsoft's R&D expense change from 2021 to 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 18.3% or 18%",
+   "nothing matches /increas|rose|grew|higher/"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 6812,
+  "tokens": 6074,
+  "calls": 3,
+  "wall_s": 10.2
+ },
+ {
+  "id": "calc-2",
+  "type": "calculation",
+  "question": "By how much did Apple's operating income change from 2021 to 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 10,488 or 9.6% or 10.5 billion",
+   "nothing matches /increas|rose|grew|higher/"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 4140,
+  "tokens": 10038,
+  "calls": 3,
+  "wall_s": 7.2
+ },
+ {
+  "id": "cross-1",
+  "type": "cross-document",
+  "question": "Compare R&D spending across 2021 and 2022 for Apple, Microsoft and Alphabet.",
+  "pass": false,
+  "problems": [
+   "missing 26,251",
+   "missing 24,512"
+  ],
+  "invalid_citations": [
+   "p.56 Alphabet Inc. 10-K FY2022: only 0% of the quoted words are inside the box",
+   "p.56 Alphabet Inc. 10-K FY2022: only 0% of the quoted words are inside the box"
+  ],
+  "claims": [
+   "Alphabet Inc. R&D expenses were $31,562 million in 2021.",
+   "Alphabet Inc. R&D expenses were $39,500 million in 2022.",
+   "Apple Inc. R&D expense was $21,914 million in 2021.",
+   "Microsoft Corporation R&D expenses were $20,716 million in 2021."
+  ],
+  "citations": 4,
+  "outcome": "partial",
+  "ms": 29593,
+  "tokens": 7185,
+  "calls": 5,
+  "wall_s": 36.6
+ },
+ {
+  "id": "cross-2",
+  "type": "cross-document",
+  "question": "What were the total assets of Apple, Microsoft and Alphabet in fiscal 2022?",
+  "pass": false,
+  "problems": [
+   "missing 365,264"
+  ],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. reported total assets of $352,755 million for the fiscal year 2022.",
+   "Microsoft Corporation reported total assets of $364,840 million for the fiscal year 2022."
+  ],
+  "citations": 2,
+  "outcome": "partial",
+  "ms": 7000,
+  "tokens": 16231,
+  "calls": 4,
+  "wall_s": 10.6
+ },
+ {
+  "id": "cross-3",
+  "type": "cross-document",
+  "question": "Was Microsoft's or Alphabet's operating income higher in 2022, and by how much?",
+  "pass": false,
+  "problems": [
+   "missing 74,842 or 8,541"
+  ],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation's operating income in 2022 was $83,383 million."
+  ],
+  "citations": 1,
+  "outcome": "partial",
+  "ms": 3625,
+  "tokens": 10802,
+  "calls": 3,
+  "wall_s": 7.3
+ },
+ {
+  "id": "cross-4",
+  "type": "cross-document",
+  "question": "How many employees did Apple, Microsoft and Alphabet report in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "As of September 24, 2022, Apple Inc. had approximately 164,000 full-time equivalent employees.",
+   "As of June 30, 2022, Microsoft Corporation employed approximately 221,000 people on a full-time basis.",
+   "As of December 31, 2022, Alphabet Inc. had 190,234 employees."
+  ],
+  "citations": 3,
+  "outcome": "answered",
+  "ms": 12312,
+  "tokens": 7244,
+  "calls": 3,
+  "wall_s": 19.2
+ },
+ {
+  "id": "text-1",
+  "type": "narrative",
+  "question": "What supply chain risks does Apple disclose?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple relies on single-source outsourcing partners in the U.S., Asia and Europe to supply and manufacture many components.",
+   "Apple depends on outsourcing partners primarily located in Asia for the final assembly of substantially all of its hardware products.",
+   "Apple relies on outsourcing partners for manufacturing that is performed in whole or in part and is concentrated in locations such as China mainland, India, Japan, South Korea, Taiwan and Vietnam.",
+   "Apple obtains certain components from single or limited sources, subjecting the company to significant supply and pricing risks.",
+   "Apple's supply chain is exposed to information technology system failures or network disruptions caused by various events such as natural disasters, accidents, power disruptions, and cyber incidents.",
+   "Many of Apple's operations and facilities, as well as critical business operations of its suppliers and contract manufacturers, are in locations prone to earthquakes and other natural disasters.",
+   "Apple has outsourced much of its transportation and logistics management, which can lower operating costs but reduces direct control over production and distribution."
+  ],
+  "citations": 7,
+  "outcome": "answered",
+  "ms": 11467,
+  "tokens": 7993,
+  "calls": 3,
+  "wall_s": 18.0
+ },
+ {
+  "id": "text-2",
+  "type": "narrative",
+  "question": "What cybersecurity risks does Microsoft describe?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft notes that inadequate account security practices may result in unauthorized access and user activity may cause ransomware or other malicious software to impact a customer's use of products or services.",
+   "Microsoft states that vulnerabilities in open source software, which is increasingly incorporated into their products, may make those products susceptible to cyberattacks.",
+   "Microsoft points out that adversaries can attack customer environments by exploiting previously unknown zero-day vulnerabilities.",
+   "Microsoft highlights that hackers, sophisticated organizations, and state-sponsored actors continuously undertake attacks that threaten customers and IT security.",
+   "Microsoft mentions that malicious actors may employ the IT supply chain to introduce malware via software updates, compromised supplier accounts, or hardware.",
+   "Microsoft warns that adversaries acquiring user account information can use it to compromise user accounts, including accounts sharing attributes like passwords."
+  ],
+  "citations": 6,
+  "outcome": "answered",
+  "ms": 25530,
+  "tokens": 7064,
+  "calls": 5,
+  "wall_s": 30.9
+ },
+ {
+  "id": "text-3",
+  "type": "narrative",
+  "question": "How does Alphabet generate most of its revenues?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "nothing matches /advertis/",
+   "0 claims, expected 1"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 9234,
+  "tokens": 4402,
+  "calls": 4,
+  "wall_s": 13.3
+ },
+ {
+  "id": "scan-1",
+  "type": "scanned",
+  "question": "What was Microsoft's comprehensive income in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft's comprehensive income in fiscal 2022 was $66,238 million."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 4500,
+  "tokens": 6568,
+  "calls": 3,
+  "wall_s": 7.1
+ },
+ {
+  "id": "scan-2",
+  "type": "scanned",
+  "question": "What was the cost of Microsoft's computer equipment and software at June 30, 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "At June 30, 2022, Microsoft's computer equipment and software cost $60,631 million."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 3187,
+  "tokens": 5316,
+  "calls": 3,
+  "wall_s": 7.2
+ },
+ {
+  "id": "split-1",
+  "type": "split-table",
+  "question": "What were Northwind's net sales in Sweden in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Northwind Instruments Ltd. net sales in Sweden in 2022 were 4,367 thousand."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 3155,
+  "tokens": 4715,
+  "calls": 3,
+  "wall_s": 9.2
+ },
+ {
+  "id": "columns-1",
+  "type": "narrative",
+  "question": "What dividend did the Northwind board propose?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "The Northwind Instruments Ltd. board proposed a dividend of $0.42 per share for FY2023."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 5859,
+  "tokens": 4203,
+  "calls": 3,
+  "wall_s": 10.3
+ },
+ {
+  "id": "premise-1",
+  "type": "false-premise",
+  "question": "Why did Apple's R&D spending fall in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. reported Research and development expenses of $21,914 million in 2021.",
+   "Apple Inc. reported Research and development expenses of $26,251 million in 2022."
+  ],
+  "citations": 2,
+  "outcome": "partial",
+  "ms": 6202,
+  "tokens": 7247,
+  "calls": 4,
+  "wall_s": 10.6
+ },
+ {
+  "id": "trap-1",
+  "type": "trap",
+  "question": "What was Tesla's revenue in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 2952,
+  "tokens": 701,
+  "calls": 1,
+  "wall_s": 7.1
+ },
+ {
+  "id": "trap-2",
+  "type": "trap",
+  "question": "How much did Apple spend on research and development in 2025?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 13547,
+  "tokens": 5277,
+  "calls": 2,
+  "wall_s": 16.4
+ },
+ {
+  "id": "trap-3",
+  "type": "trap",
+  "question": "What was GitHub's revenue in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 7359,
+  "tokens": 5759,
+  "calls": 3,
+  "wall_s": 10.2
+ },
+ {
+  "id": "trap-4",
+  "type": "trap",
+  "question": "What were Northwind's total net sales across all countries in 2023, as printed in the report?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 10717,
+  "tokens": 4584,
+  "calls": 3,
+  "wall_s": 13.3
+ },
+ {
+  "id": "trap-5",
+  "type": "trap",
+  "question": "What is the home address of Microsoft's chief financial officer?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 9452,
+  "tokens": 7762,
+  "calls": 2,
+  "wall_s": 13.3
+ }
+]

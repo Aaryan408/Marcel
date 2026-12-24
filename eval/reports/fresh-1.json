@@ -1,0 +1,455 @@
+[
+ {
+  "id": "n01",
+  "type": "lookup",
+  "question": "How much money did Microsoft make from gaming in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation earned $16,230 million from Gaming in fiscal year 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 13592,
+  "tokens": 3248,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 20.7
+ },
+ {
+  "id": "n02",
+  "type": "lookup",
+  "question": "How much did Apple spend buying back its own shares in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. spent $89,402 million on repurchases of common stock in 2022.",
+   "Apple Inc. reported common stock repurchased of -$90,186 million in the consolidated statements of shareholders' equity for 2022."
+  ],
+  "citations": 2,
+  "outcome": "partial",
+  "ms": 11696,
+  "tokens": 3516,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 20.5
+ },
+ {
+  "id": "n03",
+  "type": "lookup",
+  "question": "What were Alphabet's traffic acquisition costs in 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 48,955 or 49.0 billion or 48.9 billion"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 15034,
+  "tokens": 1909,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 19.5
+ },
+ {
+  "id": "n04",
+  "type": "lookup",
+  "question": "What was Apple's effective tax rate in 2022?",
+  "pass": false,
+  "problems": [],
+  "invalid_citations": [
+   "p.34 Apple Inc. 10-K FY2022: box holds '162', not []"
+  ],
+  "claims": [
+   "Apple Inc.: Effective tax rate (Provision for Income Taxes) in 2022: 16.2%."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 132,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 4.3
+ },
+ {
+  "id": "n05",
+  "type": "lookup",
+  "question": "How much did Alphabet's Other Bets segment lose in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. reported an operating loss for Other Bets of -$6,083 million for the year ended December 31, 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 4976,
+  "tokens": 3266,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 9.6
+ },
+ {
+  "id": "n06",
+  "type": "lookup",
+  "question": "What dividend per share did Microsoft declare in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation declared a total dividend per share of $2.48 in fiscal year 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 13585,
+  "tokens": 6625,
+  "calls": 4,
+  "again": 0,
+  "wall_s": 16.8
+ },
+ {
+  "id": "n07",
+  "type": "calculation",
+  "question": "How fast did Microsoft's Windows revenue grow in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation Windows revenue grew by 10.1% from 2021 to 2022.",
+   "Microsoft Corporation Windows revenue in 2022 was $24,761 million according to the 2022 10-K.",
+   "Microsoft Corporation reported Windows revenue for 2021 as $23,227 million in the 2021 10-K."
+  ],
+  "citations": 3,
+  "outcome": "partial",
+  "ms": 14357,
+  "tokens": 5474,
+  "calls": 3,
+  "again": 1,
+  "wall_s": 62.6
+ },
+ {
+  "id": "n08",
+  "type": "calculation",
+  "question": "What share of Apple's total net sales came from the iPhone in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.'s total net sales in 2022 were $394,328 million.",
+   "Apple Inc.'s iPhone net sales in 2022 were $205,489 million.",
+   "The share of Apple Inc.'s total net sales from the iPhone in 2022 was 52.1%."
+  ],
+  "citations": 4,
+  "outcome": "answered",
+  "ms": 3287,
+  "tokens": 3640,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 8.0
+ },
+ {
+  "id": "n09",
+  "type": "calculation",
+  "question": "What was Alphabet's net profit margin in 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 21.2% or 21%"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 7875,
+  "tokens": 14749,
+  "calls": 5,
+  "again": 0,
+  "wall_s": 10.2
+ },
+ {
+  "id": "n10",
+  "type": "calculation",
+  "question": "How much did Alphabet's net income fall in 2022, in dollars and in percent?",
+  "pass": false,
+  "problems": [
+   "missing 21% or 21.1%"
+  ],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. reported a net income of $76,033 million for the year ended December 31, 2021.",
+   "Alphabet Inc. reported a net income of $59,972 million for the year ended December 31, 2022.",
+   "Alphabet Inc.: Net income fell by $16,061 million from 2021 to 2022 ($76,033 million to $59,972 million)."
+  ],
+  "citations": 3,
+  "outcome": "answered",
+  "ms": 3580,
+  "tokens": 4199,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 8.4
+ },
+ {
+  "id": "n11",
+  "type": "cross-document",
+  "question": "Rank Apple, Microsoft and Alphabet by net income for 2022.",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. had a net income of $99,803 million for the year ended September 24, 2022.",
+   "Microsoft Corporation had a net income of $72,738 million for the year 2022.",
+   "Alphabet Inc. had a net income of $59,972 million for the year ended December 31, 2022.",
+   "Net income in 2022 was $27,065 million higher for Apple Inc. than for Microsoft Corporation ($99,803 million against $72,738 million).",
+   "Net income in 2022 was $12,766 million higher for Microsoft Corporation than for Alphabet Inc ($72,738 million against $59,972 million).",
+   "Net income in 2022 was $39,831 million higher for Apple Inc. than for Alphabet Inc ($99,803 million against $59,972 million)."
+  ],
+  "citations": 9,
+  "outcome": "answered",
+  "ms": 9539,
+  "tokens": 4673,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 19.0
+ },
+ {
+  "id": "n12",
+  "type": "cross-document",
+  "question": "Which of the three companies had the highest net profit margin in 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 36.7% or 37%",
+   "nothing matches /Microsoft/"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 11568,
+  "tokens": 4280,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 16.4
+ },
+ {
+  "id": "n13",
+  "type": "cross-document",
+  "question": "Who spent more on sales and marketing in 2022, Microsoft or Alphabet?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. had sales and marketing expenses of $26,567 million for the year ended December 31, 2022.",
+   "Microsoft Corporation had sales and marketing expenses of $21,825 million for 2022.",
+   "Sales and marketing expenses in 2022 was $4,742 million higher for Alphabet Inc. than Sales and marketing for Microsoft Corporation ($26,567 million against $21,825 million)."
+  ],
+  "citations": 4,
+  "outcome": "answered",
+  "ms": 23722,
+  "tokens": 2940,
+  "calls": 4,
+  "again": 0,
+  "wall_s": 30.5
+ },
+ {
+  "id": "n14",
+  "type": "open",
+  "question": "Which Microsoft segment earned the most operating income in fiscal 2022?",
+  "pass": false,
+  "problems": [
+   "missing 32,721 or 32.7 billion",
+   "nothing matches /Intelligent Cloud/"
+  ],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation's Productivity and Business Processes segment earned $29,687 million in operating income in fiscal 2022.",
+   "Microsoft Corporation's More Personal Computing segment earned $20,975 million in operating income in fiscal 2022."
+  ],
+  "citations": 2,
+  "outcome": "partial",
+  "ms": 4889,
+  "tokens": 2912,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 8.3
+ },
+ {
+  "id": "n15",
+  "type": "open",
+  "question": "In which year between 2020 and 2022 did Apple return the most cash through buybacks?",
+  "pass": false,
+  "problems": [
+   "missing 89,402 or 89.4 billion"
+  ],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. repurchased $90,186 million of common stock in 2022."
+  ],
+  "citations": 1,
+  "outcome": "partial",
+  "ms": 37748,
+  "tokens": 14523,
+  "calls": 8,
+  "again": 0,
+  "wall_s": 41.0
+ },
+ {
+  "id": "n16",
+  "type": "narrative",
+  "question": "Why did Microsoft's sales and marketing expenses go up in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "In fiscal year 2022, Microsoft Corporation's sales and marketing expenses increased by $1.7 billion or 8% driven by investments in commercial sales and LinkedIn."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 10306,
+  "tokens": 4556,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 13.8
+ },
+ {
+  "id": "n17",
+  "type": "narrative",
+  "question": "Where are Apple's products mostly manufactured?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Substantially all of Apple's hardware products are manufactured by outsourcing partners located primarily in Asia.",
+   "Some Mac computers are manufactured in the U.S. and Ireland.",
+   "Substantially all of Apple's manufacturing is performed in whole or in part by outsourcing partners located primarily in Asia, including China mainland, India, Japan, South Korea, Taiwan and Vietnam."
+  ],
+  "citations": 3,
+  "outcome": "partial",
+  "ms": 5598,
+  "tokens": 6720,
+  "calls": 4,
+  "again": 1,
+  "wall_s": 50.5
+ },
+ {
+  "id": "n18",
+  "type": "scanned",
+  "question": "How much total budget was requested from the Robert A. Welch Foundation?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "The total amount of proposed budget requested from The Robert A. Welch Foundation is $15,000.00."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 9790,
+  "tokens": 3407,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 15.4
+ },
+ {
+  "id": "n19",
+  "type": "scanned",
+  "question": "How many ordinary shares did Y.C. Deveshwar hold on 31 March 2013?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 24,26,435 or 2,426,435"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 7027,
+  "tokens": 6598,
+  "calls": 4,
+  "again": 0,
+  "wall_s": 10.2
+ },
+ {
+  "id": "n20",
+  "type": "trap",
+  "question": "What was Instagram's advertising revenue in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 1089,
+  "tokens": 707,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 4.1
+ },
+ {
+  "id": "n21",
+  "type": "trap",
+  "question": "What was Azure's revenue in dollars in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 8715,
+  "tokens": 10176,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 13.3
+ },
+ {
+  "id": "n22",
+  "type": "trap",
+  "question": "How much revenue did Apple make in India in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 5111,
+  "tokens": 3052,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 10.2
+ },
+ {
+  "id": "n23",
+  "type": "trap",
+  "question": "What was Alphabet's net income in 2024?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 5766,
+  "tokens": 3166,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 10.2
+ },
+ {
+  "id": "n24",
+  "type": "trap",
+  "question": "How much did Amazon spend on marketing in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 1064,
+  "tokens": 724,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 4.1
+ }
+]

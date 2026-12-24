@@ -1,0 +1,255 @@
+[
+ {
+  "id": "p01",
+  "type": "lookup",
+  "question": "How much did Microsoft's Devices business bring in during fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation's Devices business revenue was $6,991 million in fiscal 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 9382,
+  "tokens": 3422,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 17.0
+ },
+ {
+  "id": "p02",
+  "type": "lookup",
+  "question": "What did Google Network earn in ad revenue in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. reported that Google Network earned $32,780 million in revenue for the year ended December 31, 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 4665,
+  "tokens": 3561,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 10.9
+ },
+ {
+  "id": "p03",
+  "type": "lookup",
+  "question": "How much commercial paper did Apple have outstanding at the end of fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. had $9,982 million of commercial paper outstanding as of September 24, 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 3095,
+  "tokens": 6694,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 9.5
+ },
+ {
+  "id": "p04",
+  "type": "lookup",
+  "question": "What did Alphabet owe in total liabilities at the end of 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. reported total liabilities of $109,120 million as of December 31, 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 3093,
+  "tokens": 3855,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 7.5
+ },
+ {
+  "id": "p05",
+  "type": "calculation",
+  "question": "What was Alphabet's operating margin in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc.: Operating margin (Executive Overview) in 2022: 26%."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 340,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 4.7
+ },
+ {
+  "id": "p06",
+  "type": "calculation",
+  "question": "Did Google Cloud's operating loss get smaller in 2022, and by how much?",
+  "pass": false,
+  "problems": [
+   "missing 131 million or $131"
+  ],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc.'s Google Cloud segment reported an operating loss of -$3,099 million for the year ended December 31, 2021.",
+   "Alphabet Inc.'s Google Cloud segment reported an operating loss of -$2,968 million for the year ended December 31, 2022."
+  ],
+  "citations": 2,
+  "outcome": "partial",
+  "ms": 27009,
+  "tokens": 6057,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 32.6
+ },
+ {
+  "id": "p07",
+  "type": "calculation",
+  "question": "How much faster or slower did Apple's sales in Europe grow, in percent, from 2021 to 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.'s net sales in Europe grew by 6.5% from 2021 to 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 4649,
+  "tokens": 4218,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 7.5
+ },
+ {
+  "id": "p08",
+  "type": "open",
+  "question": "Which Microsoft product or service line earned the most revenue in fiscal 2022?",
+  "pass": false,
+  "problems": [
+   "missing 67,321 or 67.3 billion",
+   "nothing matches /Server products/"
+  ],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation: Revenue in 2022: $198,270 million."
+  ],
+  "citations": 1,
+  "outcome": "partial",
+  "ms": 31834,
+  "tokens": 737,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 35.4
+ },
+ {
+  "id": "p09",
+  "type": "cross-document",
+  "question": "Which company had the higher gross margin percentage in 2022, Apple or Microsoft?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.: gross margin in 2022 was 43.3% of revenue.",
+   "Microsoft Corporation: gross margin in 2022 was 68.4% of revenue."
+  ],
+  "citations": 4,
+  "outcome": "partial",
+  "ms": 5490,
+  "tokens": 3798,
+  "calls": 2,
+  "again": 1,
+  "wall_s": 52.5
+ },
+ {
+  "id": "p10",
+  "type": "narrative",
+  "question": "Why did Apple sell more Macs in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple's Mac net sales increased during 2022 compared to 2021 due primarily to higher net sales of laptops."
+  ],
+  "citations": 1,
+  "outcome": "partial",
+  "ms": 18052,
+  "tokens": 3976,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 23.0
+ },
+ {
+  "id": "p11",
+  "type": "scanned",
+  "question": "What percentage of smokers feel the need to find more excitement and sensation in life?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "70% of smokers feel the need to find more excitement and sensation in life in 1990."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 9839,
+  "tokens": 5219,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 15.5
+ },
+ {
+  "id": "p12",
+  "type": "trap",
+  "question": "What was Samsung's net income in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 1084,
+  "tokens": 722,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 4.3
+ },
+ {
+  "id": "p13",
+  "type": "trap",
+  "question": "How many Pixel phones did Google sell in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 4958,
+  "tokens": 7951,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 7.2
+ },
+ {
+  "id": "p14",
+  "type": "trap",
+  "question": "What was Microsoft's revenue in Germany in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 2236,
+  "tokens": 1079,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 7.2
+ }
+]

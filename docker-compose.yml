@@ -1,0 +1,35 @@
+# docker compose up -d --build            database, API with web app, one worker
+# docker compose up -d --scale worker=3   more ingestion workers
+name: docqa
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment: { POSTGRES_USER: docqa, POSTGRES_PASSWORD: docqa, POSTGRES_DB: docqa }
+    ports: ["127.0.0.1:5433:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U docqa"]
+      interval: 3s
+      retries: 20
+  api: &app
+    build: .
+    image: docqa-app
+    env_file: .env
+    environment: { DATABASE_URL: "postgresql://docqa:docqa@db:5432/docqa", TEST_MAIL_HOST: mail }
+    volumes: ["./data:/srv/data"]
+    depends_on: { db: { condition: service_healthy } }
+    ports: ["127.0.0.1:8000:8000"]
+    restart: unless-stopped
+  worker:
+    <<: *app
+    ports: []
+    command: ["python", "-m", "app.worker"]
+    stop_grace_period: 60s
+  mail:  # test mailbox: shows account emails at http://localhost:8025 until a real mail server is set in .env
+    image: axllent/mailpit:latest
+    environment: { MP_MAX_MESSAGES: 200 }
+    ports: ["127.0.0.1:8025:8025", "127.0.0.1:1025:1025"]
+    restart: unless-stopped
+volumes:
+  pgdata:

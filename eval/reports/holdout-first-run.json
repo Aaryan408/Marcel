@@ -1,0 +1,212 @@
+[
+ {
+  "id": "hold-1",
+  "type": "lookup",
+  "question": "How much revenue did YouTube ads bring in during 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. reported YouTube ads revenues of $29,243 million for the year ended December 31, 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 7437,
+  "tokens": 3714,
+  "calls": 2,
+  "wall_s": 16.3
+ },
+ {
+  "id": "hold-2",
+  "type": "lookup",
+  "question": "What was LinkedIn's revenue in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "LinkedIn's revenue for Microsoft Corporation in fiscal 2022 was $13,816 million."
+  ],
+  "citations": 1,
+  "outcome": "partial",
+  "ms": 7547,
+  "tokens": 3644,
+  "calls": 2,
+  "wall_s": 16.6
+ },
+ {
+  "id": "hold-3",
+  "type": "lookup",
+  "question": "What was Apple's total term debt at the end of fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. total term debt for 2022 was $111,824 million."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 3313,
+  "tokens": 5285,
+  "calls": 2,
+  "wall_s": 9.4
+ },
+ {
+  "id": "hold-4",
+  "type": "lookup",
+  "question": "How much goodwill did Microsoft have at June 30, 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation had $67,524 million of goodwill at June 30, 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 4297,
+  "tokens": 4825,
+  "calls": 3,
+  "wall_s": 9.4
+ },
+ {
+  "id": "hold-5",
+  "type": "calculation",
+  "question": "By what percentage did Apple's Services net sales grow from 2021 to 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 14.2% or 14%",
+   "nothing matches /increas|rose|grew|higher/"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 4250,
+  "tokens": 6690,
+  "calls": 3,
+  "wall_s": 7.2
+ },
+ {
+  "id": "hold-6",
+  "type": "calculation",
+  "question": "How did Apple's net sales in Japan change between 2021 and 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple's net sales in Japan decreased by 8.8% between 2021 and 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 4859,
+  "tokens": 6696,
+  "calls": 3,
+  "wall_s": 7.4
+ },
+ {
+  "id": "hold-7",
+  "type": "cross-document",
+  "question": "Compare the net income of Apple and Microsoft in fiscal 2022.",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "In fiscal 2022, Microsoft Corporation reported a net income of $72,738 million.",
+   "In fiscal 2022, Apple Inc. reported a net income of $99,803 million."
+  ],
+  "citations": 2,
+  "outcome": "partial",
+  "ms": 4655,
+  "tokens": 12382,
+  "calls": 3,
+  "wall_s": 8.2
+ },
+ {
+  "id": "hold-8",
+  "type": "cross-document",
+  "question": "How much cash and cash equivalents did Apple, Microsoft and Alphabet each hold at the end of fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. held $23,646 million in cash and cash equivalents at the end of fiscal 2022 (September 24, 2022).",
+   "Microsoft Corporation held $13,931 million in cash and cash equivalents at the end of fiscal 2022.",
+   "Alphabet Inc. held $21,879 million in cash and cash equivalents at the end of fiscal 2022 (As of December 31, 2022)."
+  ],
+  "citations": 3,
+  "outcome": "answered",
+  "ms": 4375,
+  "tokens": 13664,
+  "calls": 2,
+  "wall_s": 42.3
+ },
+ {
+  "id": "hold-9",
+  "type": "narrative",
+  "question": "Why did Apple's iPad net sales decrease in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.'s iPad net sales decreased during 2022 compared to 2021 due primarily to lower net sales of iPad Pro."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 24125,
+  "tokens": 5475,
+  "calls": 4,
+  "wall_s": 56.3
+ },
+ {
+  "id": "hold-10",
+  "type": "narrative",
+  "question": "Who does Alphabet say it competes with?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet states that its current and potential domestic and international competitors range from large and established companies to emerging start-ups.",
+   "Alphabet faces competition in every aspect of its business from general purpose search engines and information services.",
+   "Alphabet faces competition from vertical search engines and e-commerce providers for queries related to travel, jobs, and health.",
+   "Alphabet faces competition from online advertising platforms and networks, as well as other forms of advertising like billboards, magazines, newspapers, radio, and television.",
+   "Alphabet faces competition from digital content and application platform providers, providers of enterprise cloud services, and companies that design, manufacture, and market consumer hardware products including businesses with developed proprietary platforms.",
+   "Alphabet faces competition from providers of digital video services, social networks, providers of workspace communication and connectivity products, and digital assistant providers."
+  ],
+  "citations": 6,
+  "outcome": "answered",
+  "ms": 6422,
+  "tokens": 7528,
+  "calls": 3,
+  "wall_s": 13.9
+ },
+ {
+  "id": "hold-11",
+  "type": "trap",
+  "question": "How many iPhone units did Apple sell in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 2702,
+  "tokens": 4925,
+  "calls": 2,
+  "wall_s": 7.2
+ },
+ {
+  "id": "hold-12",
+  "type": "trap",
+  "question": "What was Amazon Web Services revenue in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 890,
+  "tokens": 724,
+  "calls": 1,
+  "wall_s": 4.1
+ }
+]

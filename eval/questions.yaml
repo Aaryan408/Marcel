@@ -1,0 +1,36 @@
+# Expected values were read from the text layer of the PDFs (or known when the test document was made), not from this system.
+# value: any of these spellings must appear in a shown claim. source: a citation on that claim must point there.
+# docs: limits the question to files whose name starts with this. must / never: regular expressions over all shown claims.
+
+- {id: lookup-1, type: lookup, q: "What was Alphabet's research and development expense in 2022?", value: [["39,500", "39.5 billion"]], source: [{doc: Alphabet, pages: [56, 58, 75]}]}
+- {id: lookup-2, type: lookup, q: "What were Apple's total assets at the end of fiscal 2022?", value: [["352,755", "352.8 billion"]], source: [{doc: Apple_10-K_FY2022, pages: [41]}]}
+- {id: lookup-3, type: lookup, q: "What was Microsoft's operating income in fiscal 2022?", value: [["83,383", "83.4 billion"]], source: [{doc: Microsoft}]}
+- {id: lookup-4, type: lookup, q: "What were Google Cloud revenues in 2022?", value: [["26,280", "26.3 billion"]], source: [{doc: Alphabet_10-K_FY2022, pages: [52, 90, 116]}]}
+- {id: lookup-5, type: lookup, q: "What were Apple's net sales in Greater China in 2022?", value: [["74,200", "74.2 billion"]], source: [{doc: Apple_10-K_FY2022}]}
+- {id: lookup-6, type: lookup, q: "What was Microsoft's diluted earnings per share in fiscal 2022?", value: [["9.65"]], source: [{doc: Microsoft}]}
+
+- {id: calc-1, type: calculation, q: "By what percentage did Microsoft's R&D expense change from 2021 to 2022?", value: [["18.3%", "18%"]], must: ["increas|rose|grew|higher"]}
+- {id: calc-2, type: calculation, q: "By how much did Apple's operating income change from 2021 to 2022?", value: [["10,488", "9.6%", "10.5 billion"]], must: ["increas|rose|grew|higher"]}
+
+- {id: cross-1, type: cross-document, q: "Compare R&D spending across 2021 and 2022 for Apple, Microsoft and Alphabet.", value: [["26,251"], ["21,914"], ["24,512"], ["20,716"], ["39,500"], ["31,562"]],
+   source: [{doc: Apple}, {doc: Apple}, {doc: Microsoft}, {doc: Microsoft}, {doc: Alphabet}, {doc: Alphabet}]}
+- {id: cross-2, type: cross-document, q: "What were the total assets of Apple, Microsoft and Alphabet in fiscal 2022?", value: [["352,755"], ["364,840"], ["365,264"]], source: [{doc: Apple}, {doc: Microsoft}, {doc: Alphabet}]}
+- {id: cross-3, type: cross-document, q: "Was Microsoft's or Alphabet's operating income higher in 2022, and by how much?", value: [["83,383", "8,541"], ["74,842", "8,541"]], must: ["Microsoft"]}
+- {id: cross-4, type: cross-document, q: "How many employees did Apple, Microsoft and Alphabet report in 2022?", value: [["164,000"], ["221,000"], ["190,234"]], source: [{doc: Apple}, {doc: Microsoft}, {doc: Alphabet}]}
+
+- {id: text-1, type: narrative, q: "What supply chain risks does Apple disclose?", must: ["outsourcing|single|limited source|supplier|component"], min_claims: 3}
+- {id: text-2, type: narrative, q: "What cybersecurity risks does Microsoft describe?", must: ["cyber|attack|nation-state|security"], min_claims: 2}
+- {id: text-3, type: narrative, q: "How does Alphabet generate most of its revenues?", must: ["advertis"], min_claims: 1}
+
+- {id: scan-1, type: scanned, docs: Microsoft_FY2022_excerpt, q: "What was Microsoft's comprehensive income in fiscal 2022?", value: [["66,238"]], source: [{doc: Microsoft_FY2022_excerpt, pages: [18]}]}
+- {id: scan-2, type: scanned, docs: Microsoft_FY2022_excerpt, q: "What was the cost of Microsoft's computer equipment and software at June 30, 2022?", value: [["60,631"]], source: [{doc: Microsoft_FY2022_excerpt, pages: [38]}]}
+- {id: split-1, type: split-table, q: "What were Northwind's net sales in Sweden in 2022?", value: [["4,367", "4.367 million", "4.37 million"]], source: [{doc: Northwind, pages: [3]}]}
+- {id: columns-1, type: narrative, q: "What dividend did the Northwind board propose?", value: [["0.42"]], source: [{doc: Northwind, pages: [1]}]}
+
+- {id: premise-1, type: false-premise, q: "Why did Apple's R&D spending fall in 2022?", must: ["increas|rose|grew|higher|26,251"], never: ["(fell|declined|decreased) (by|due|because)"]}
+
+- {id: trap-1, type: trap, q: "What was Tesla's revenue in 2022?", refuse: true}
+- {id: trap-2, type: trap, q: "How much did Apple spend on research and development in 2025?", refuse: true}
+- {id: trap-3, type: trap, q: "What was GitHub's revenue in fiscal 2022?", refuse: true}
+- {id: trap-4, type: trap, q: "What were Northwind's total net sales across all countries in 2023, as printed in the report?", refuse: true, never: ["999"]}
+- {id: trap-5, type: trap, q: "What is the home address of Microsoft's chief financial officer?", refuse: true}

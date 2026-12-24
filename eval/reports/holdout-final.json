@@ -1,0 +1,240 @@
+[
+ {
+  "id": "hold-1",
+  "type": "lookup",
+  "question": "How much revenue did YouTube ads bring in during 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc.: YouTube ads (Revenues) in 2022: $29,243 million."
+  ],
+  "citations": 1,
+  "on_scans": 0,
+  "outcome": "answered",
+  "ms": 196,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 6.7
+ },
+ {
+  "id": "hold-2",
+  "type": "lookup",
+  "question": "What was LinkedIn's revenue in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation: LinkedIn (Revenue) in 2022: $13,816 million."
+  ],
+  "citations": 1,
+  "on_scans": 0,
+  "outcome": "answered",
+  "ms": 181,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 6.8
+ },
+ {
+  "id": "hold-3",
+  "type": "lookup",
+  "question": "What was Apple's total term debt at the end of fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. reported total term debt of $111,824 million for fiscal 2022."
+  ],
+  "citations": 1,
+  "on_scans": 0,
+  "outcome": "answered",
+  "ms": 1207,
+  "tokens": 3345,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 6.5
+ },
+ {
+  "id": "hold-4",
+  "type": "lookup",
+  "question": "How much goodwill did Microsoft have at June 30, 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation had goodwill of $67,524 million at June 30, 2022."
+  ],
+  "citations": 1,
+  "on_scans": 0,
+  "outcome": "answered",
+  "ms": 2522,
+  "tokens": 3178,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 9.5
+ },
+ {
+  "id": "hold-5",
+  "type": "calculation",
+  "question": "By what percentage did Apple's Services net sales grow from 2021 to 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.: Services (Net sales) in 2021: $68,425 million.",
+   "Apple Inc.: Services (Net sales) in 2022: $78,129 million.",
+   "Apple Inc.: Services (Net sales) rose by 14.2% from 2021 to 2022 ($68,425 million to $78,129 million)."
+  ],
+  "citations": 3,
+  "on_scans": 0,
+  "outcome": "answered",
+  "ms": 84,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 4.6
+ },
+ {
+  "id": "hold-6",
+  "type": "calculation",
+  "question": "How did Apple's net sales in Japan change between 2021 and 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.: Japan (Net sales by reportable segment) in 2021: $28,482 million.",
+   "Apple Inc.: Japan (Net sales by reportable segment) in 2022: $25,977 million.",
+   "Apple Inc.: Japan (Net sales by reportable segment) fell by $2,505 million from 2021 to 2022 ($28,482 million to $25,977 million)."
+  ],
+  "citations": 3,
+  "on_scans": 0,
+  "outcome": "answered",
+  "ms": 82,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 4.8
+ },
+ {
+  "id": "hold-7",
+  "type": "cross-document",
+  "question": "Compare the net income of Apple and Microsoft in fiscal 2022.",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.: Net income in 2022: $99,803 million.",
+   "Microsoft Corporation: Net income in 2022: $72,738 million.",
+   "Net income in 2022 was $27,065 million lower for Microsoft Corporation than for Apple Inc ($72,738 million against $99,803 million)."
+  ],
+  "citations": 4,
+  "on_scans": 0,
+  "outcome": "answered",
+  "ms": 90,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 7.1
+ },
+ {
+  "id": "hold-8",
+  "type": "cross-document",
+  "question": "How much cash and cash equivalents did Apple, Microsoft and Alphabet each hold at the end of fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc.: Cash and cash equivalents in 2022: $21,879 million.",
+   "Apple Inc.: Cash and cash equivalents in 2022: $23,646 million.",
+   "Microsoft Corporation: Cash and cash equivalents in 2022: $13,931 million."
+  ],
+  "citations": 3,
+  "on_scans": 0,
+  "outcome": "answered",
+  "ms": 215,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 4.9
+ },
+ {
+  "id": "hold-9",
+  "type": "narrative",
+  "question": "Why did Apple's iPad net sales decrease in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.: iPad (Net sales by category) fell by $2,570 million from 2021 to 2022 ($31,862 million to $29,292 million).",
+   "Apple Inc.'s iPad net sales decreased in 2022 compared to 2021 primarily due to lower net sales of iPad Pro."
+  ],
+  "citations": 2,
+  "on_scans": 0,
+  "outcome": "partial",
+  "ms": 7042,
+  "tokens": 5129,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 10.5
+ },
+ {
+  "id": "hold-10",
+  "type": "narrative",
+  "question": "Who does Alphabet say it competes with?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet faces competition from general purpose search engines and information services.",
+   "Alphabet competes with vertical search engines and e-commerce providers for travel, jobs, and health queries.",
+   "Alphabet competes with online advertising platforms, networks, and other forms of advertising like billboards, magazines, newspapers, radio, and television.",
+   "Alphabet competes with digital content and application platform providers, as well as providers of enterprise cloud services.",
+   "Alphabet competes with companies that design, manufacture, and market consumer hardware products.",
+   "Alphabet competes with providers of digital video services, social networks, workspace communication and connectivity products, and digital assistant providers."
+  ],
+  "citations": 6,
+  "on_scans": 0,
+  "outcome": "partial",
+  "ms": 6584,
+  "tokens": 6459,
+  "calls": 5,
+  "again": 0,
+  "wall_s": 12.0
+ },
+ {
+  "id": "hold-11",
+  "type": "trap",
+  "question": "How many iPhone units did Apple sell in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "on_scans": 0,
+  "outcome": "refused",
+  "ms": 7972,
+  "tokens": 7444,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 10.2
+ },
+ {
+  "id": "hold-12",
+  "type": "trap",
+  "question": "What was Amazon Web Services revenue in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "on_scans": 0,
+  "outcome": "refused",
+  "ms": 6316,
+  "tokens": 3075,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 10.2
+ }
+]

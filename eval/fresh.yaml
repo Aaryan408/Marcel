@@ -1,0 +1,85 @@
+# Questions written after the first 37, in four rounds. Each round was run once before anything was changed for it (reports fresh-1 to fresh-3).
+# The failures then led to fixes, so none of these questions is independent any more. Format: see questions.yaml.
+
+# Round 1, report fresh-1
+- {id: n01, type: lookup, q: "How much money did Microsoft make from gaming in fiscal 2022?", value: [["16,230", "16.2 billion"]], source: [{doc: Microsoft}]}
+- {id: n02, type: lookup, q: "How much did Apple spend buying back its own shares in 2022?", value: [["89,402", "89.4 billion", "90.2 billion"]], source: [{doc: Apple_10-K_FY2022}]}
+- {id: n03, type: lookup, q: "What were Alphabet's traffic acquisition costs in 2022?", value: [["48,955", "49.0 billion", "48.9 billion"]], source: [{doc: Alphabet_10-K_FY2022}]}
+- {id: n04, type: lookup, q: "What was Apple's effective tax rate in 2022?", value: [["16.2"]], source: [{doc: Apple_10-K_FY2022}]}
+- {id: n05, type: lookup, q: "How much did Alphabet's Other Bets segment lose in 2022?", value: [["6,083", "6.1 billion"]], source: [{doc: Alphabet_10-K_FY2022}]}
+- {id: n06, type: lookup, q: "What dividend per share did Microsoft declare in fiscal 2022?", value: [["2.48"]], source: [{doc: Microsoft}]}
+- {id: n07, type: calculation, q: "How fast did Microsoft's Windows revenue grow in fiscal 2022?", value: [["10%", "10.1%", "2,273"]]}
+- {id: n08, type: calculation, q: "What share of Apple's total net sales came from the iPhone in 2022?", value: [["52.1%", "52%"]]}
+- {id: n09, type: calculation, q: "What was Alphabet's net profit margin in 2022?", value: [["21.2%", "21%"]]}
+- {id: n10, type: calculation, q: "How much did Alphabet's net income fall in 2022, in dollars and in percent?", value: [["16,061", "16.1 billion"], ["21%", "21.1%"]]}
+- {id: n11, type: cross-document, q: "Rank Apple, Microsoft and Alphabet by net income for 2022.", value: [["99,803"], ["72,738"], ["59,972"]]}
+- {id: n12, type: cross-document, q: "Which of the three companies had the highest net profit margin in 2022?", value: [["36.7%", "37%"]], must: ["Microsoft"]}
+- {id: n13, type: cross-document, q: "Who spent more on sales and marketing in 2022, Microsoft or Alphabet?", value: [["21,825"], ["26,567"]], must: ["Alphabet"]}
+- {id: n14, type: open, q: "Which Microsoft segment earned the most operating income in fiscal 2022?", value: [["32,721", "32.7 billion"]], must: ["Intelligent Cloud"]}
+- {id: n15, type: open, q: "In which year between 2020 and 2022 did Apple return the most cash through buybacks?", value: [["89,402", "89.4 billion"]], must: ["2022"]}
+- {id: n16, type: narrative, q: "Why did Microsoft's sales and marketing expenses go up in fiscal 2022?", must: ["LinkedIn|commercial sales"], min_claims: 1}
+- {id: n17, type: narrative, q: "Where are Apple's products mostly manufactured?", must: ["China|Asia"], min_claims: 1}
+- {id: n18, type: scanned, q: "How much total budget was requested from the Robert A. Welch Foundation?", value: [["15,000"]], source: [{doc: DocVQA, pages: [2]}]}
+- {id: n19, type: scanned, q: "How many ordinary shares did Y.C. Deveshwar hold on 31 March 2013?", value: [["24,26,435", "2,426,435"]], source: [{doc: DocVQA, pages: [9]}]}
+- {id: n20, type: trap, q: "What was Instagram's advertising revenue in 2022?", refuse: true}
+- {id: n21, type: trap, q: "What was Azure's revenue in dollars in fiscal 2022?", refuse: true}
+- {id: n22, type: trap, q: "How much revenue did Apple make in India in 2022?", refuse: true}
+- {id: n23, type: trap, q: "What was Alphabet's net income in 2024?", refuse: true}
+- {id: n24, type: trap, q: "How much did Amazon spend on marketing in 2022?", refuse: true}
+
+# Round 2, report fresh-2
+- {id: m01, type: lookup, q: "How much inventory was Apple holding at the end of fiscal 2022?", value: [["4,946", "4.9 billion"]], source: [{doc: Apple_10-K_FY2022}]}
+- {id: m02, type: lookup, q: "What did Microsoft earn from server products and cloud services in fiscal 2022?", value: [["67,321", "67.3 billion"]], source: [{doc: Microsoft}]}
+- {id: m03, type: lookup, q: "How much of its own stock did Alphabet repurchase in 2022?", value: [["59.3 billion", "59,296", "59,300", "61.5 billion"]], source: [{doc: Alphabet_10-K_FY2022}]}
+- {id: m04, type: lookup, q: "What portion of Alphabet's 2022 revenue came from the United States?", value: [["47.7%", "48%"]], source: [{doc: Alphabet_10-K_FY2022}]}
+- {id: m05, type: calculation, q: "What was Microsoft's gross margin as a percentage of revenue in fiscal 2022?", value: [["68.4%", "68%"]]}
+- {id: m06, type: calculation, q: "What was Apple's operating margin in 2022?", value: [["30.3%", "30%"]]}
+- {id: m07, type: calculation, q: "By how many dollars and what percent did Apple's Mac sales rise in 2022?", value: [["4,987", "5.0 billion"], ["14%", "14.2%"]]}
+- {id: m08, type: calculation, q: "What percentage of its revenue did Alphabet spend on R&D in 2022?", value: [["14.0%", "14%"]]}
+- {id: m09, type: cross-document, q: "Which of Apple, Microsoft and Alphabet spent the largest share of revenue on research and development in 2022?", value: [["14.0%", "14%"]], must: ["Alphabet"]}
+- {id: m10, type: cross-document, q: "Whose general and administrative costs were larger in 2022, Microsoft's or Alphabet's?", value: [["5,900"], ["15,724"]], must: ["Alphabet"]}
+- {id: m11, type: open, q: "Which Apple product category brought in the least net sales in 2022?", value: [["29,292", "29.3 billion"]], must: ["iPad"]}
+- {id: m12, type: open, q: "Which region had the highest sales for Apple in 2022?", value: [["169,658", "169.7 billion"]], must: ["Americas"]}
+- {id: m13, type: narrative, q: "What caused Google Cloud's revenue to grow in 2022?", must: ["Google Cloud Platform|GCP|Workspace"], min_claims: 1}
+- {id: m14, type: trap, q: "What was Netflix's operating income in 2022?", refuse: true}
+- {id: m15, type: trap, q: "How many Xbox consoles did Microsoft sell in fiscal 2022?", refuse: true}
+- {id: m16, type: trap, q: "What was Apple's advertising spend in 2023?", refuse: true}
+
+# Round 3, report fresh-3
+- {id: p01, type: lookup, q: "How much did Microsoft's Devices business bring in during fiscal 2022?", value: [["6,991", "7.0 billion"]], source: [{doc: Microsoft}]}
+- {id: p02, type: lookup, q: "What did Google Network earn in ad revenue in 2022?", value: [["32,780", "32.8 billion"]], source: [{doc: Alphabet_10-K_FY2022}]}
+- {id: p03, type: lookup, q: "How much commercial paper did Apple have outstanding at the end of fiscal 2022?", value: [["9,982", "10.0 billion"]], source: [{doc: Apple_10-K_FY2022}]}
+- {id: p04, type: lookup, q: "What did Alphabet owe in total liabilities at the end of 2022?", value: [["109,120", "109.1 billion"]], source: [{doc: Alphabet_10-K_FY2022}]}
+- {id: p05, type: calculation, q: "What was Alphabet's operating margin in 2022?", value: [["26.5%", "26%"]]}
+- {id: p06, type: calculation, q: "Did Google Cloud's operating loss get smaller in 2022, and by how much?", value: [["131 million", "$131"]]}
+- {id: p07, type: calculation, q: "How much faster or slower did Apple's sales in Europe grow, in percent, from 2021 to 2022?", value: [["7%", "6.5%"]]}
+- {id: p08, type: open, q: "Which Microsoft product or service line earned the most revenue in fiscal 2022?", value: [["67,321", "67.3 billion"]], must: ["Server products"]}
+- {id: p09, type: cross-document, q: "Which company had the higher gross margin percentage in 2022, Apple or Microsoft?", value: [["43.3%"], ["68.4%", "68%"]], must: ["Microsoft"]}
+- {id: p10, type: narrative, q: "Why did Apple sell more Macs in 2022?", must: ["laptop"], min_claims: 1}
+- {id: p11, type: scanned, q: "What percentage of smokers feel the need to find more excitement and sensation in life?", value: [["70"]], source: [{doc: DocVQA, pages: [10]}]}
+- {id: p12, type: trap, q: "What was Samsung's net income in 2022?", refuse: true}
+- {id: p13, type: trap, q: "How many Pixel phones did Google sell in 2022?", refuse: true}
+- {id: p14, type: trap, q: "What was Microsoft's revenue in Germany in fiscal 2022?", refuse: true}
+
+# Round 4: hard questions about mistakes found in a review, report tough
+- {id: q01, type: lookup, q: "What was Alphabet's operating income for Google Cloud in 2022?", value: [["2,968"]], must: ["-\\$2,968|loss"], never: ["26,280"], source: [{doc: Alphabet_10-K_FY2022}]}
+- {id: q02, type: lookup, q: "How much did Intelligent Cloud contribute to Microsoft's operating income in fiscal 2022?", value: [["32,721"]], never: ["30,182"], source: [{doc: Microsoft}]}
+- {id: q03, type: calculation, q: "What was the operating margin of Microsoft's Intelligent Cloud segment in fiscal 2022?", value: [["43.5%"]], never: ["42.1%"]}
+- {id: q04, type: calculation, q: "What was Google Cloud's operating margin in 2022?", value: [["11.3%"]], must: ["-11.3|loss|negative"]}
+- {id: q05, type: narrative, q: "What is the purchase price of Activision Blizzard?", value: [["68.7 billion", "95.00"]], source: [{doc: Microsoft}]}
+- {id: q06, type: narrative, q: "Why did Microsoft buy Nuance Communications, and for how much?", value: [["18.8 billion", "19.7 billion", "18,761"]]}
+- {id: q07, type: false-premise, q: "Why did Google Cloud make an operating profit in 2022?", must: ["loss|-\\$2,968"], never: ["operating (profit|income) of \\$2,968"]}
+- {id: q08, type: open, q: "Which Alphabet segment lost the most money in 2022?", value: [["6,083"]], must: ["Other Bets"]}
+- {id: q09, type: lookup, q: "How much goodwill did the Intelligent Cloud segment have at June 30, 2022?", value: [["30,182"]], source: [{doc: Microsoft}]}
+- {id: q10, type: trap, q: "What was Tesla's operating margin in 2022?", refuse: true}
+- {id: q11, type: trap, q: "What was Amazon's revenue in 2022?", refuse: true}
+- {id: q12, type: trap, q: "What was Microsoft's net interest margin in fiscal 2022?", refuse: true}
+- {id: q13, type: trap, q: "What was Google Cloud's net income in 2022?", refuse: true}
+- {id: q14, type: trap, q: "How did Tesla's revenue change from 2021 to 2022?", refuse: true}
+
+# Round 5: charts, a range of years, and naming the file. Written together with the fixes for them, so they show that the fixes work, not how the system does on unseen questions.
+- {id: c01, type: chart, q: "How many units did Northwind ship in 2022?", value: [["520"]], source: [{doc: Northwind, pages: [6]}], never: ["455", "610", "310"]}
+- {id: c02, type: chart, q: "In which year did Northwind ship the most units, and how many?", value: [["610"]], must: ["2023"], source: [{doc: Northwind, pages: [6]}]}
+- {id: c03, type: trap, q: "How many units did Northwind ship in 2019?", refuse: true}
+- {id: c04, type: chart, q: "Which indexes does Apple compare its stock performance with in its 2022 report?", must: ["S&P 500|S&P Index", "Information Technology"], source: [{doc: Apple_10-K_FY2022}]}
+- {id: c05, type: lookup, q: "What was Apple's revenue from 2020 to 2022?", value: [["274,515"], ["365,817"], ["394,328"]], source: [{doc: Apple}, {doc: Apple}, {doc: Apple}]}

@@ -1,0 +1,303 @@
+[
+ {
+  "id": "m01",
+  "type": "lookup",
+  "question": "How much inventory was Apple holding at the end of fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. held $4,946 million in inventories at the end of fiscal year 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 8030,
+  "tokens": 2966,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 14.2
+ },
+ {
+  "id": "m02",
+  "type": "lookup",
+  "question": "What did Microsoft earn from server products and cloud services in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation earned $67,321 million from server products and cloud services in fiscal 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 6781,
+  "tokens": 3029,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 14.4
+ },
+ {
+  "id": "m03",
+  "type": "lookup",
+  "question": "How much of its own stock did Alphabet repurchase in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. repurchased $59,296 million of its own stock in 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 7535,
+  "tokens": 5625,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 10.8
+ },
+ {
+  "id": "m04",
+  "type": "lookup",
+  "question": "What portion of Alphabet's 2022 revenue came from the United States?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "In 2022, Alphabet Inc. generated $134,814 million in revenue from the United States.",
+   "The United States accounted for 48% of Alphabet Inc.'s total revenue in 2022."
+  ],
+  "citations": 2,
+  "outcome": "partial",
+  "ms": 5018,
+  "tokens": 7589,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 10.3
+ },
+ {
+  "id": "m05",
+  "type": "calculation",
+  "question": "What was Microsoft's gross margin as a percentage of revenue in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft's gross margin as a percentage of revenue in fiscal 2022 was 68.4%."
+  ],
+  "citations": 2,
+  "outcome": "answered",
+  "ms": 30175,
+  "tokens": 3497,
+  "calls": 4,
+  "again": 0,
+  "wall_s": 38.0
+ },
+ {
+  "id": "m06",
+  "type": "calculation",
+  "question": "What was Apple's operating margin in 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 30.3% or 30%"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 1583,
+  "tokens": 2379,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 4.1
+ },
+ {
+  "id": "m07",
+  "type": "calculation",
+  "question": "By how many dollars and what percent did Apple's Mac sales rise in 2022?",
+  "pass": false,
+  "problems": [
+   "missing 4,987 or 5.0 billion",
+   "missing 14% or 14.2%"
+  ],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. reported Mac net sales of $40,177 million in 2022.",
+   "Apple Inc. reported Mac net sales of $35,190 million in 2021."
+  ],
+  "citations": 2,
+  "outcome": "partial",
+  "ms": 12936,
+  "tokens": 6251,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 16.8
+ },
+ {
+  "id": "m08",
+  "type": "calculation",
+  "question": "What percentage of its revenue did Alphabet spend on R&D in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. spent 14% of its revenue on research and development expenses in 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 3144,
+  "tokens": 3528,
+  "calls": 2,
+  "again": 1,
+  "wall_s": 50.2
+ },
+ {
+  "id": "m09",
+  "type": "cross-document",
+  "question": "Which of Apple, Microsoft and Alphabet spent the largest share of revenue on research and development in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. spent 14.0% of its revenue on research and development in 2022.",
+   "Apple Inc. spent 6.7% of its revenue on research and development in 2022.",
+   "Microsoft Corporation spent 12.4% of its revenue on research and development in 2022."
+  ],
+  "citations": 6,
+  "outcome": "partial",
+  "ms": 17039,
+  "tokens": 7014,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 21.3
+ },
+ {
+  "id": "m10",
+  "type": "cross-document",
+  "question": "Whose general and administrative costs were larger in 2022, Microsoft's or Alphabet's?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc.'s general and administrative expenses for the year ended December 31, 2022, were $15,724 million.",
+   "Microsoft Corporation's general and administrative expenses for 2022 were $5,900 million.",
+   "General and administrative in 2022 was $9,824 million lower for Microsoft Corporation than General and administrative expenses for Alphabet Inc ($5,900 million against $15,724 million)."
+  ],
+  "citations": 4,
+  "outcome": "answered",
+  "ms": 4337,
+  "tokens": 2905,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 9.0
+ },
+ {
+  "id": "m11",
+  "type": "open",
+  "question": "Which Apple product category brought in the least net sales in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "In 2022, Apple Inc. reported net sales of $29,292 million for the iPad category.",
+   "In 2022, Apple Inc. reported net sales of $40,177 million for the Mac category.",
+   "In 2022, Apple Inc. reported net sales of $41,241 million for the Wearables, Home and Accessories category.",
+   "In 2022, Apple Inc. reported net sales of $78,129 million for the Services category.",
+   "In 2022, Apple Inc. reported net sales of $205,489 million for the iPhone category."
+  ],
+  "citations": 5,
+  "outcome": "partial",
+  "ms": 5681,
+  "tokens": 7951,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 14.7
+ },
+ {
+  "id": "m12",
+  "type": "open",
+  "question": "Which region had the highest sales for Apple in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "In 2022, Apple Inc. reported the highest net sales in the Americas region at $169,658 million."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 5408,
+  "tokens": 4413,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 11.6
+ },
+ {
+  "id": "m13",
+  "type": "narrative",
+  "question": "What caused Google Cloud's revenue to grow in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Google Cloud's revenue growth in 2022 was primarily driven by Google Cloud Platform.",
+   "Google Workspace offerings were the second largest driver of Google Cloud's revenue growth in 2022.",
+   "Infrastructure and platform services were the largest contributors to the growth within Google Cloud Platform.",
+   "Google Cloud Platform generates revenue from infrastructure, platform, and other services.",
+   "Google Workspace generates revenue from cloud-based communication and collaboration tools for enterprises.",
+   "Customer usage is a factor that can affect fluctuations in Google Cloud revenues."
+  ],
+  "citations": 6,
+  "outcome": "partial",
+  "ms": 30367,
+  "tokens": 5803,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 37.6
+ },
+ {
+  "id": "m14",
+  "type": "trap",
+  "question": "What was Netflix's operating income in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 1495,
+  "tokens": 721,
+  "calls": 1,
+  "again": 0,
+  "wall_s": 4.1
+ },
+ {
+  "id": "m15",
+  "type": "trap",
+  "question": "How many Xbox consoles did Microsoft sell in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 23591,
+  "tokens": 7391,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 28.6
+ },
+ {
+  "id": "m16",
+  "type": "trap",
+  "question": "What was Apple's advertising spend in 2023?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 23981,
+  "tokens": 5487,
+  "calls": 4,
+  "again": 0,
+  "wall_s": 28.7
+ }
+]

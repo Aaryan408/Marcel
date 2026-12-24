@@ -1,0 +1,177 @@
+[
+ {
+  "id": "n03",
+  "type": "lookup",
+  "question": "What were Alphabet's traffic acquisition costs in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc.'s traffic acquisition costs (TAC) were $48,955 million for the year ended December 31, 2022."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 2639,
+  "tokens": 2170,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 10.9
+ },
+ {
+  "id": "n04",
+  "type": "lookup",
+  "question": "What was Apple's effective tax rate in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc.: Effective tax rate (Provision for Income Taxes) in 2022: 16.2%."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 285,
+  "tokens": 0,
+  "calls": 0,
+  "again": 0,
+  "wall_s": 7.0
+ },
+ {
+  "id": "n07",
+  "type": "calculation",
+  "question": "How fast did Microsoft's Windows revenue grow in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Microsoft Corporation: Windows rose by 10.1% from 2021 to 2022 ($22,488 million to $24,761 million).",
+   "Microsoft Corporation's Windows revenue was $24,761 million in fiscal 2022.",
+   "Microsoft Corporation's Windows revenue was $22,488 million in fiscal 2021."
+  ],
+  "citations": 3,
+  "outcome": "answered",
+  "ms": 19996,
+  "tokens": 8785,
+  "calls": 4,
+  "again": 0,
+  "wall_s": 29.2
+ },
+ {
+  "id": "n09",
+  "type": "calculation",
+  "question": "What was Alphabet's net profit margin in 2022?",
+  "pass": false,
+  "problems": [
+   "refused, but the documents hold the answer",
+   "missing 21.2% or 21%"
+  ],
+  "invalid_citations": [],
+  "claims": [],
+  "citations": 0,
+  "outcome": "refused",
+  "ms": 16715,
+  "tokens": 14037,
+  "calls": 4,
+  "again": 0,
+  "wall_s": 19.4
+ },
+ {
+  "id": "n10",
+  "type": "calculation",
+  "question": "How much did Alphabet's net income fall in 2022, in dollars and in percent?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. reported a net income of $76,033 million for the year ended December 31, 2021.",
+   "Alphabet Inc. reported a net income of $59,972 million for the year ended December 31, 2022.",
+   "Alphabet Inc.: Net income fell by $16,061 million from 2021 to 2022 ($76,033 million to $59,972 million).",
+   "Alphabet Inc.: Net income fell by 21.1% from 2021 to 2022 ($76,033 million to $59,972 million)."
+  ],
+  "citations": 4,
+  "outcome": "answered",
+  "ms": 5625,
+  "tokens": 4215,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 15.5
+ },
+ {
+  "id": "n12",
+  "type": "cross-document",
+  "question": "Which of the three companies had the highest net profit margin in 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Alphabet Inc. reported a net income of $59,972 million for the year ended December 31, 2022.",
+   "Alphabet Inc. reported total revenues of $282,836 million for the year ended December 31, 2022.",
+   "Microsoft Corporation reported a net income of $72,738 million for 2022.",
+   "Microsoft Corporation reported revenue of $198,270 million for 2022.",
+   "Microsoft Corporation had a net profit margin of 36.7% in 2022.",
+   "Apple Inc. had a net profit margin of 25.3% in 2022."
+  ],
+  "citations": 8,
+  "outcome": "partial",
+  "ms": 12977,
+  "tokens": 7626,
+  "calls": 3,
+  "again": 0,
+  "wall_s": 26.6
+ },
+ {
+  "id": "n14",
+  "type": "open",
+  "question": "Which Microsoft segment earned the most operating income in fiscal 2022?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "In fiscal 2022, the Intelligent Cloud segment earned the most operating income for Microsoft Corporation at $32,721 million.",
+   "In fiscal 2022, the Productivity and Business Processes segment earned $29,687 million in operating income for Microsoft Corporation.",
+   "In fiscal 2022, the More Personal Computing segment earned $20,975 million in operating income for Microsoft Corporation."
+  ],
+  "citations": 3,
+  "outcome": "partial",
+  "ms": 23025,
+  "tokens": 3792,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 29.3
+ },
+ {
+  "id": "n15",
+  "type": "open",
+  "question": "In which year between 2020 and 2022 did Apple return the most cash through buybacks?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Apple Inc. repurchased $89,402 million of common stock in 2022."
+  ],
+  "citations": 1,
+  "outcome": "partial",
+  "ms": 25106,
+  "tokens": 8461,
+  "calls": 6,
+  "again": 0,
+  "wall_s": 29.7
+ },
+ {
+  "id": "n19",
+  "type": "scanned",
+  "question": "How many ordinary shares did Y.C. Deveshwar hold on 31 March 2013?",
+  "pass": true,
+  "problems": [],
+  "invalid_citations": [],
+  "claims": [
+   "Y.C. Deveshwar held 2,426,435 ordinary shares as on 31st March, 2013."
+  ],
+  "citations": 1,
+  "outcome": "answered",
+  "ms": 8808,
+  "tokens": 4325,
+  "calls": 2,
+  "again": 0,
+  "wall_s": 15.4
+ }
+]

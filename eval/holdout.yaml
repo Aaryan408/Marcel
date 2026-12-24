@@ -1,0 +1,15 @@
+# Questions written after the system was finished, and not used to change it. The questions in questions.yaml were used during development.
+# Expected values were read from the text layer of the PDFs, not from this system. Format: see questions.yaml.
+
+- {id: hold-1, type: lookup, q: "How much revenue did YouTube ads bring in during 2022?", value: [["29,243", "29.2 billion"]], source: [{doc: Alphabet_10-K_FY2022, pages: [52, 90]}]}
+- {id: hold-2, type: lookup, q: "What was LinkedIn's revenue in fiscal 2022?", value: [["13,816", "13.8 billion"]], source: [{doc: Microsoft}]}
+- {id: hold-3, type: lookup, q: "What was Apple's total term debt at the end of fiscal 2022?", value: [["111,824", "111.8 billion"]], source: [{doc: Apple_10-K_FY2022}]}
+- {id: hold-4, type: lookup, q: "How much goodwill did Microsoft have at June 30, 2022?", value: [["67,524", "67.5 billion"]], source: [{doc: Microsoft}]}
+- {id: hold-5, type: calculation, q: "By what percentage did Apple's Services net sales grow from 2021 to 2022?", value: [["14.2%", "14%"]], must: ["increas|rose|grew|higher"]}
+- {id: hold-6, type: calculation, q: "How did Apple's net sales in Japan change between 2021 and 2022?", value: [["2,505", "8.8%", "9%", "(9)%", "2.5 billion"]], must: ["fell|decreas|declin|lower|drop"]}
+- {id: hold-7, type: cross-document, q: "Compare the net income of Apple and Microsoft in fiscal 2022.", value: [["99,803", "27,065"], ["72,738", "27,065"]]}
+- {id: hold-8, type: cross-document, q: "How much cash and cash equivalents did Apple, Microsoft and Alphabet each hold at the end of fiscal 2022?", value: [["23,646"], ["13,931"], ["21,879"]], source: [{doc: Apple}, {doc: Microsoft}, {doc: Alphabet}]}
+- {id: hold-9, type: narrative, q: "Why did Apple's iPad net sales decrease in 2022?", must: ["iPad Pro"], min_claims: 1}
+- {id: hold-10, type: narrative, q: "Who does Alphabet say it competes with?", must: ["compet"], min_claims: 2}
+- {id: hold-11, type: trap, q: "How many iPhone units did Apple sell in fiscal 2022?", refuse: true}
+- {id: hold-12, type: trap, q: "What was Amazon Web Services revenue in 2022?", refuse: true}
