@@ -4,6 +4,7 @@ import json
 import mimetypes
 import os
 import re
+import shutil
 import threading
 import uuid
 from contextlib import asynccontextmanager
@@ -24,9 +25,25 @@ FILES = settings.data_dir / "files"
 _pdfium = threading.Lock()  # pdfium is not thread safe
 
 
+def _seed_corpus() -> None:
+    """Link preloaded corpus PDFs into FILES by SHA-256 so ephemeral hosts can serve them after restart."""
+    corpus = settings.data_dir / "corpus"
+    if not corpus.is_dir():
+        return
+    for src in sorted(corpus.glob("*.pdf")):
+        sha = hashlib.sha256(src.read_bytes()).hexdigest()
+        dst = FILES / f"{sha}.pdf"
+        if not dst.exists():
+            try:
+                os.link(src, dst)
+            except OSError:
+                shutil.copy2(src, dst)
+
+
 @asynccontextmanager
 async def lifespan(_: FastAPI):
     FILES.mkdir(parents=True, exist_ok=True)
+    _seed_corpus()
     db.init()
     db.run("UPDATE queries SET status = 'failed', error = 'The server restarted.' WHERE status = 'running'")
     yield

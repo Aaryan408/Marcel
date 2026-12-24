@@ -2,7 +2,10 @@
 **/.venv
 **/dist
 **/__pycache__
-data
+data/*
+!data/corpus
+data/corpus/*
+!data/corpus/*.pdf
 corpus
 eval
 .git
